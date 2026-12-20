@@ -1,0 +1,11 @@
+# lucasvance-ops21 local ignores (1abff5)
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+dist/
+build/
+*.egg-info/
+.venv/
+.coverage
+coverage.xml
